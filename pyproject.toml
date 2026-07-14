@@ -1,0 +1,10 @@
+[project]
+name = "openai-audio-translator"
+version = "0.1.0"
+description = "Didactic example of Audio Speech and Transcription (TTS & Whisper) using the OpenAI SDK"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=1.59.0",
+    "python-dotenv>=1.0.1",
+]

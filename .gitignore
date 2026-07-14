@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.python-version
+uv.lock
+# Excluir áudios gerados pelo script de teste
+input_portuguese.mp3
+output_english.mp3
